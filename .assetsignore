@@ -1,0 +1,10 @@
+.wrangler/
+wrangler.jsonc
+.assetsignore
+.gitignore
+.git/
+README.md
+README.en.md
+LICENSE
+*.jpg
+*.png
